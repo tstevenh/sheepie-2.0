@@ -74,7 +74,7 @@
     "name": "LumiCloud Eye Mask",
     "tagline": "The weightless blackout experience.",
     "originalPrice": "IDR 299.000",
-    "price": "IDR 218.000",
+    "price": "IDR 238.000",
     "description": "LumiCloud is a light, soft cotton eye mask shaped to block light for most sleepers without pressing on the eyes. Breathable, adjustable and easy to pack for nights, naps and travel.",
     "benefits": [
       "Soft Cotton Fabric",
@@ -112,7 +112,7 @@
     "bundles": [
       {
         "qty": 1,
-        "price": "IDR 218.000",
+        "price": "IDR 238.000",
         "originalPrice": "IDR 299.000",
         "images": {
           "blue": "/images/products/lumicloud/bundle-blue-single.webp",
@@ -121,7 +121,7 @@
       },
       {
         "qty": 2,
-        "price": "IDR 426.000",
+        "price": "IDR 466.000",
         "originalPrice": "IDR 578.000",
         "images": {
           "blue": "/images/products/lumicloud/bundle-blue-x2.webp",
@@ -130,7 +130,7 @@
       },
       {
         "qty": 3,
-        "price": "IDR 639.000",
+        "price": "IDR 699.000",
         "originalPrice": "IDR 867.000",
         "images": {
           "blue": "/images/products/lumicloud/bundle-blue-x3.webp",
@@ -139,7 +139,7 @@
       },
       {
         "qty": 4,
-        "price": "IDR 852.000",
+        "price": "IDR 932.000",
         "originalPrice": "IDR 1.156.000",
         "images": {
           "blue": "/images/products/lumicloud/bundle-blue-x4.webp",
@@ -153,7 +153,7 @@
     "name": "CalmiCloud Earplugs",
     "tagline": "Moldable silence for a chaotic world.",
     "originalPrice": "IDR 108.000",
-    "price": "IDR 88.000",
+    "price": "IDR 98.000",
     "description": "CalmiCloud earplugs are made from soft, moldable silicone that covers the outer ear instead of pushing in. Reusable and comfortable for side sleepers, they help quiet snoring, AC hum and traffic.",
     "benefits": [
       "Custom-fit moldable silicone",
@@ -177,25 +177,25 @@
     "bundles": [
       {
         "qty": 1,
-        "price": "IDR 88.000",
+        "price": "IDR 98.000",
         "originalPrice": "IDR 108.000",
         "image": "/images/products/calmicloud/bundle-single-white.webp"
       },
       {
         "qty": 2,
-        "price": "IDR 166.000",
+        "price": "IDR 191.000",
         "originalPrice": "IDR 216.000",
         "image": "/images/products/calmicloud/bundle-x2-white.webp"
       },
       {
         "qty": 3,
-        "price": "IDR 254.000",
+        "price": "IDR 284.000",
         "originalPrice": "IDR 324.000",
         "image": "/images/products/calmicloud/bundle-x3-white.webp"
       },
       {
         "qty": 4,
-        "price": "IDR 342.000",
+        "price": "IDR 377.000",
         "originalPrice": "IDR 432.000",
         "image": "/images/products/calmicloud/bundle-x4-white.webp"
       }

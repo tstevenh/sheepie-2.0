@@ -61,8 +61,8 @@ describe("product catalog", () => {
     const prices = (slug: "cervicloud" | "lumicloud" | "calmicloud") =>
       getProduct(slug, "en").bundles.map((b) => [b.qty, b.price, b.originalPrice]);
     expect(prices("cervicloud")).toEqual([[1, 838000, 1399000], [2, 1656000, 2798000], [3, 2489000, 4197000], [4, 3322000, 5596000]]);
-    expect(prices("lumicloud")).toEqual([[1, 218000, 299000], [2, 426000, 578000], [3, 639000, 867000], [4, 852000, 1156000]]);
-    expect(prices("calmicloud")).toEqual([[1, 88000, 108000], [2, 166000, 216000], [3, 254000, 324000], [4, 342000, 432000]]);
+    expect(prices("lumicloud")).toEqual([[1, 238000, 299000], [2, 466000, 578000], [3, 699000, 867000], [4, 932000, 1156000]]);
+    expect(prices("calmicloud")).toEqual([[1, 98000, 108000], [2, 191000, 216000], [3, 284000, 324000], [4, 377000, 432000]]);
     expect(getProduct("cervicloud", "id").bundles.map((b) => b.label)).toEqual(["Satuan", "Paket isi 2", "Paket isi 3", "Paket isi 4"]);
   });
 
