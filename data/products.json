@@ -73,7 +73,7 @@
     "slug": "lumicloud",
     "name": "LumiCloud Eye Mask",
     "tagline": "The weightless blackout experience.",
-    "originalPrice": "IDR 299.000",
+    "originalPrice": "IDR 289.000",
     "price": "IDR 238.000",
     "description": "LumiCloud is a light, soft cotton eye mask shaped to block light for most sleepers without pressing on the eyes. Breathable, adjustable and easy to pack for nights, naps and travel.",
     "benefits": [
@@ -113,7 +113,7 @@
       {
         "qty": 1,
         "price": "IDR 238.000",
-        "originalPrice": "IDR 299.000",
+        "originalPrice": "IDR 289.000",
         "images": {
           "blue": "/images/products/lumicloud/bundle-blue-single.webp",
           "apricot": "/images/products/lumicloud/bundle-apricot-single.webp"
